@@ -1,0 +1,26 @@
+<mat-card class="form-container">
+  <form
+    (ngSubmit)="submit()"
+    [formGroup]="form"
+    class="row g-2 align-items-end"
+  >
+    <div class="inputContainer">
+      <input class="form-control input" formControlName="firstName" placeholder="First Name"/>
+    </div>
+    <div class="inputContainer">
+      <input class="form-control input" formControlName="lastName" placeholder="Last Name"/>
+    </div>
+    <div class="inputContainer">
+      <input class="form-control input" formControlName="email" type="email" placeholder="Email"/>
+    </div>
+    <div class="inputContainer">
+      <input class="form-control input" formControlName="phone" placeholder="Phone"/>
+    </div>
+    <div class="inputContainer">
+      <input class="form-control input" formControlName="address" placeholder="Address"/>
+    </div>
+    <div class="inputContainer">
+      <button class="input">Add</button>
+    </div>
+  </form>
+</mat-card>

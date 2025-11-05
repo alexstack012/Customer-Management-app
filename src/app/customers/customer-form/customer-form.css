@@ -1,0 +1,34 @@
+.form-container{
+    background-color: #9DB2BF;
+    padding: 1rem;
+    border-radius: 8px;
+    color: #DDE6ED;
+    width: 90%;
+    height: 100%;
+    box-shadow: 2px 3px 4px 3px rgba(0, 0, 0, 0.4);
+    border: 1px solid #DDE6ED;
+    display: flex;
+}
+
+.input {
+    background-color: #9DB2BF;
+    color: #DDE6ED;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+
+input::placeholder {
+    color: #DDE6ED;
+}
+
+.inputContainer {
+    border-radius: 7px;
+    border: 1px solid #DDE6ED;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 2px 3px 4px 3px rgba(0, 0, 0, 0.4);
+}
